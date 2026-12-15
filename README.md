@@ -17,7 +17,6 @@
 </p>
 
 ---
-
 ## 📌 Overview
 
 **GUIDO** is an autonomous mobile robot developed for a simulated **Mars survival mission** as part of the **ET2223 – Microprocessors, Microcontrollers and Embedded Systems** module at **General Sir John Kotelawala Defence University**.
