@@ -512,27 +512,6 @@ This project strengthened practical knowledge in:
 
 ---
 
-## 🔮 Future Improvements
-
-Possible future developments include:
-
-* Computer vision-based object recognition
-* Camera integration
-* AI-based potato-object classification
-* SLAM-based autonomous navigation
-* LiDAR integration
-* Wireless monitoring and control
-* Mobile application connectivity
-* Real-time telemetry dashboard
-* Improved path-planning algorithms
-* Wheel-encoder feedback
-* Automatic PID tuning
-* Battery-level monitoring
-* GPS-based outdoor navigation
-* More advanced robotic-arm control
-* Machine learning-based mission decisions
-
----
 
 ## 📜 License
 
