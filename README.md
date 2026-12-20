@@ -15,7 +15,6 @@
 <p align="center">
   <b>Autonomous navigation, obstacle avoidance, ramp climbing, colour detection and object collection using Arduino Mega 2560.</b>
 </p>
-
 ---
 ## 📌 Overview
 
