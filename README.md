@@ -1,5 +1,6 @@
 # 🤖 GUIDO – Autonomous Mars Survival Robot
 
+
 ![Platform](https://img.shields.io/badge/Platform-Arduino%20Mega%202560-blue)
 ![Language](https://img.shields.io/badge/Language-Embedded%20C%2FC%2B%2B-green)
 ![Control](https://img.shields.io/badge/Control-PID-orange)
